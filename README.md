@@ -44,7 +44,6 @@ field and expanding its datasets, detectors, and evaluation tools.
 - [🗃️ Supported Datasets](#supported-datasets)
 - [🧠 Supported Detectors](#supported-detectors)
 - [📝 Citation](#citation)
-- [⚖️ License](#license)
 - [🛤️ Next Steps](#next-steps)
 - [✉️ Contact](#contact)
 
@@ -242,7 +241,7 @@ The following dataset names are used in configurations and command-line options:
 
 | Dataset | Paper | Publication |
 |---|---|---|
-| Mega-MMDF | [DeepfakeBench-MM: A Comprehensive Benchmark for Multimodal Deepfake Detection](https://arxiv.org/abs/2510.22622) | arXiv 2025 |
+| Mega-MMDF | [Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines](https://arxiv.org/abs/2510.22622) | arXiv 2026 |
 | FakeAVCeleb | [FakeAVCeleb: A Novel Audio-Video Multimodal Deepfake Dataset](https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/d9d4f495e875a2e075a1a4a6e1b9770f-Abstract-round2.html) | NeurIPS Datasets and Benchmarks 2021 |
 | LAV-DF | [Glitch in the Matrix: A Large Scale Benchmark for Content Driven Audio-Visual Forgery Detection and Localization](https://www.sciencedirect.com/science/article/pii/S1077314223001984) | CVIU 2023 |
 | PolyGlotFake | [PolyGlotFake: A Novel Multilingual and Multimodal DeepFake Dataset](https://link.springer.com/chapter/10.1007/978-3-031-78341-8_12) | ICPR 2024 |
@@ -283,7 +282,16 @@ in [configs/detectors/audio_video/](configs/detectors/audio_video/README.md).
 <a id="citation"></a>
 ## 📝 Citation
 
-TODO
+If you use Mega-MMDF or DeepfakeBench-MM in your research, please cite the following work:
+
+```bibtex
+@article{megammdf,
+  title={Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines},
+  author={Zhao, Kangran and Zhang, Xiaoyu and Chen, Yupeng and Chen, Yize and Guan, Weinan and Zheng, Bo and Liao, Yufan and Sun, Chengzhe and Datta, Soumyya Kanti and Liu, Qingshan and Lyu, Siwei and Wu, Baoyuan},
+  journal={arXiv preprint arXiv:2510.22622},
+  year={2026}
+}
+```
 
 <!-- <a id="license"></a>
 ## ⚖️ License
@@ -328,7 +336,7 @@ We plan to:
 
 This repository is licensed by [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) under Creative Commons Attribution-NonCommercial 4.0 International Public License (identified as [CC BY-NC-4.0 in SPDX](https://spdx.org/licenses/)). More details about the license could be found in [LICENSE](./LICENSE).
 
-This project is built by the Intelligent Digital Economy Securit (iDES) Lab at The School of Data Science (SDS) of The Chinese University of Hong Kong, Shenzhen, directed by Professor [Baoyuan Wu](https://sites.google.com/site/baoyuanwu2015/home). The iDES Lab focuses on the research of trustworthy AI, including adversarial machine learning , agent security and safety, deepfake and AIGC detection, data governance, etc
+This project is developed by the **Secure Computing Lab of Big Data (SCLBD)** at **The Chinese University of Hong Kong, Shenzhen**, led by Professor [Baoyuan Wu](https://sites.google.com/site/baoyuanwu2015/home).
 
 If you have any suggestions, comments, or wish to contribute code or propose methods, we warmly welcome your input. Please contact us at [Baoyuan Wu](mailto:wubaoyuan@cuhk.edu.cn) or [Kangran Zhao](mailto:kangranzhao@link.cuhk.edu.cn). We look forward to collaborating with you in pushing the boundaries of deepfake detection.
 
